@@ -1,0 +1,327 @@
+[
+  {
+    "path": ".github/workflows/python-app.yml",
+    "sha256": "f49ff9307819424fb7654efb13d568fc5b92ddd2f52ea4a12c9256a160de2d82",
+    "bytes": 3950
+  },
+  {
+    "path": "README.md",
+    "sha256": "e445fbd549fbf1ffe2d851977a9514be4bca64a8a62db97a73d9f293cd77019f",
+    "bytes": 1074
+  },
+  {
+    "path": "uts-sbdt/.gitignore",
+    "sha256": "8a7f4758e375bd353d0887fb51e02bc6a3b6fc20c7f413bae4a54a5153b0bf04",
+    "bytes": 101
+  },
+  {
+    "path": "uts-sbdt/Laporan_Tugas_Proyek_Terintegrasi_Ifan_Agung_Arisadi_20230801162.pdf",
+    "sha256": "06ee36f50ad7bb75eba6b2ed9bf199e9a70c2de10f9ac8c99fd57d8e6e14cc92",
+    "bytes": 3536472
+  },
+  {
+    "path": "uts-sbdt/PROVENANCE.json",
+    "sha256": "d7e71a38c84ecd0d93f28a45c6d0e5685768176a3746c565020b830836131fd2",
+    "bytes": 511
+  },
+  {
+    "path": "uts-sbdt/README.md",
+    "sha256": "6540626fd4ae6fcb06294d1c81aa7213e09afe54e34d3c9ba3d8d82a40153a42",
+    "bytes": 7290
+  },
+  {
+    "path": "uts-sbdt/VALIDATION.md",
+    "sha256": "436cb1062a9a5fb712c875248c69350a77d657f37fcbded01c5b7b3a41bdb090",
+    "bytes": 2352
+  },
+  {
+    "path": "uts-sbdt/backend/.dockerignore",
+    "sha256": "336e49e225693fcacda415d4014548b2a46d9ed5334dae6cc22561d7c23043cb",
+    "bytes": 45
+  },
+  {
+    "path": "uts-sbdt/backend/Dockerfile",
+    "sha256": "259916107f82d402380740e41cb63915e8139a70544be304a024342bc34800eb",
+    "bytes": 607
+  },
+  {
+    "path": "uts-sbdt/backend/app/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "uts-sbdt/backend/app/demo.html",
+    "sha256": "32351b3051063c19dfd0173b369ed5f7c6780d7eebb1b263aab09dd931473d90",
+    "bytes": 8122
+  },
+  {
+    "path": "uts-sbdt/backend/app/main.py",
+    "sha256": "8a9fb24520df5a1807cab2b7c8fa8c4c7aef429d21cf23c38c4f37a7fcbf8514",
+    "bytes": 7908
+  },
+  {
+    "path": "uts-sbdt/backend/requirements-test.txt",
+    "sha256": "9a99941d95e9d7a01bac4b5eb8f68f3ef27e369a86e2d4bf9a117fa178cf6c82",
+    "bytes": 99
+  },
+  {
+    "path": "uts-sbdt/backend/requirements.lock",
+    "sha256": "6ebc404cd365fefa2bc2552785fb123f54d91a4d06eced8079f1d566eaab6e01",
+    "bytes": 166
+  },
+  {
+    "path": "uts-sbdt/backend/training/dataset_bengkel.csv",
+    "sha256": "7bfb605fb173b516f03526e423aac7024c7a97d950fb9bc20a4c0f7a1825b40e",
+    "bytes": 601
+  },
+  {
+    "path": "uts-sbdt/backend/training/train_model.py",
+    "sha256": "fb69bb1696b4a1353617c0131697732f352ae47425c1d97df847c38f2fcbec7c",
+    "bytes": 2637
+  },
+  {
+    "path": "uts-sbdt/database/001_schema.sql",
+    "sha256": "5e134caa579da2886cb8aad8f2be9b37962a648270df136099377af4cf7eff89",
+    "bytes": 697
+  },
+  {
+    "path": "uts-sbdt/database/init-primary.sh",
+    "sha256": "505d6eb427546226b892a753bf1ed1dfcd42785631da964caec8493a2a05c13b",
+    "bytes": 813
+  },
+  {
+    "path": "uts-sbdt/database/start-replica.sh",
+    "sha256": "2e60368a37098ae5c2cdad0f31f1132de6ece018378e94298bb786b2e5d3044b",
+    "bytes": 989
+  },
+  {
+    "path": "uts-sbdt/docker-compose.yml",
+    "sha256": "fa95e15a32cecb2413630b7e890ebcde256dbe01b29dc259a2080ad9392c01ea",
+    "bytes": 2885
+  },
+  {
+    "path": "uts-sbdt/gateway/nginx.conf",
+    "sha256": "77111c5dda0a7c4c1a61d0a891e70f3dc0712001f90bef8a26c50d2c2c7b46d7",
+    "bytes": 432
+  },
+  {
+    "path": "uts-sbdt/kubernetes/ingress.yaml",
+    "sha256": "ff216cdb5a0cf9a8060da74b0864a93e7090ca4eda68223bcf7462c23c085d99",
+    "bytes": 2453
+  },
+  {
+    "path": "uts-sbdt/kubernetes/kind.yaml",
+    "sha256": "f3b9063d811b663293ca5ca4bcaefd94580523d2f94156a1b466b8ac79b8d194",
+    "bytes": 212
+  },
+  {
+    "path": "uts-sbdt/kubernetes/workloads.yaml",
+    "sha256": "8206ef6fbf23856fb1a177fdfb147b5c451246be8ad115e5140a86be15d267fb",
+    "bytes": 6699
+  },
+  {
+    "path": "uts-sbdt/scripts/bootstrap.py",
+    "sha256": "36ebc6ea12bc6d69bc0f6e7dd5124935b5c218c5473ae424429a593733cd09f7",
+    "bytes": 3010
+  },
+  {
+    "path": "uts-sbdt/scripts/browser-proof.py",
+    "sha256": "a8b13f65b1b5507fcdf35d95b767d5b50f4b3c900ac473eb76dd9d229a2cd5ea",
+    "bytes": 2827
+  },
+  {
+    "path": "uts-sbdt/scripts/deploy-k8s.py",
+    "sha256": "8a0bf935b7e62cd6051fcd382a5810262bb29f43c0927e3c2cbf98bb87865556",
+    "bytes": 1459
+  },
+  {
+    "path": "uts-sbdt/scripts/e2e.py",
+    "sha256": "c387c99763a7d0ee4a0a3df9e11546e7fd97c42c2f806c91691c263fec7a0fd5",
+    "bytes": 10300
+  },
+  {
+    "path": "uts-sbdt/scripts/local-lab.sh",
+    "sha256": "0b75061041c0c2ea00ff663cc6b63185a9268a4d52424da132eadf6a7629b62a",
+    "bytes": 2455
+  },
+  {
+    "path": "uts-sbdt/tests/test_security_and_model.py",
+    "sha256": "92bbb9f5ad69f59004106c57458eead654e73b475b00ce45b2edadca03b8c428",
+    "bytes": 4248
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/FILE_MANIFEST.json",
+    "sha256": "a4046e461ef3dc8b883008289f5f28bd7db473d50e4db0ea7fa55b1d358aa1c7",
+    "bytes": 5008
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/api-image-id.txt",
+    "sha256": "2bb4da9787d133a8d8829659792a83747bacd908a8085c706a922975f3581858",
+    "bytes": 74
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/captured-at.txt",
+    "sha256": "39b5a47ae9e426c24e7c537446796b5d62ee936835a23cf6f41d7e0b711c6beb",
+    "bytes": 21
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/compose-browser.json",
+    "sha256": "69295e00d0f249b928cd3e6ef6b997f9f347afd49f41e5de3551a8d418add05f",
+    "bytes": 410
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/compose-checks.txt",
+    "sha256": "051195ba8a26b67c6d6aabaf9ebef4f1715472c7fa873521d37d822d3e255dd2",
+    "bytes": 3330
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/compose-history-table.png",
+    "sha256": "bf79d91f80fdb3b2cac1f45515fd3db7fb2a088f2c41c6cdae3c5cba832601c6",
+    "bytes": 33325
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/compose-inference-history.png",
+    "sha256": "2da96360a51b29e8cf22dfb513cb05aab8cb5dd9f25064b4b0c18f27dd1e76b5",
+    "bytes": 123890
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/compose-inference-result.png",
+    "sha256": "1a775f2834dd2560297f275979cabd9261fcc6d34bb65514cee2a028376744b0",
+    "bytes": 21106
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/compose-resources.txt",
+    "sha256": "79dd5449f635284ad283d53fb953ef3baba5a9d0342b479054ac1f6108167139",
+    "bytes": 1053
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/compose-results.json",
+    "sha256": "750ddb3cb29e0f55e14ede2e42d6775a869e6c67f625b06c688567215bc6d305",
+    "bytes": 4147
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/compose-sso-form.png",
+    "sha256": "cf24bfd4692e2d52befab4e686561b4ca8e8272a22d9e93e01a08ca01e75ec4b",
+    "bytes": 4574
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/compose-sso-login.png",
+    "sha256": "9b5ead1933b652791320ebcea558966b10c6c291df1804ba4b2d8b6d5b77956e",
+    "bytes": 74606
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/compose-sso-success.png",
+    "sha256": "1cf9cac15f8d98ddb60ffbcf660a59d54bb6aaf230802e2c068db941c44608be",
+    "bytes": 115305
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/docker-version.txt",
+    "sha256": "2ae020f3f57ae9c336245f714ccd21231da52d43c87b3264f44f1e469bf3b921",
+    "bytes": 801
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-browser.json",
+    "sha256": "37c841d168c5a4c731081470b40e4cf3458412f6f9230f98256a5e1f04ee0be9",
+    "bytes": 413
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-checks.txt",
+    "sha256": "80208d2e23f93ca65dba3d223b0db92fdff04b27299ed0c8825bc2f523b8dffe",
+    "bytes": 5654
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-history-table.png",
+    "sha256": "7690648146007087ac0ebf63e84f934facbf35bf5bf295c1e8574811009a9a87",
+    "bytes": 25340
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-inference-history.png",
+    "sha256": "e4f62ee3935d6754d7882946ec9c88dce6b3cc29b645ad3dee16e9fe15e5ae11",
+    "bytes": 115312
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-inference-result.png",
+    "sha256": "4e57860aae5a3643d975b33e1aa6e580ccb80684580e71b0caa941a12f014a1e",
+    "bytes": 21126
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-objects.txt",
+    "sha256": "5bfb8cbadbb67e6edc159567cbb6a21a6a7dfbd5d8d7b69b613767cbb0e98b72",
+    "bytes": 1130
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-pods-compact.txt",
+    "sha256": "7c03bdacde1f31e7e5839e454be1a8c62ca33ecc338c19399ad24e6276f48621",
+    "bytes": 235
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-pvc-compact.txt",
+    "sha256": "685949fae07a8a64cf589080a6e5c811c3c5ece8899f6ca1e165210fbdf5a0ff",
+    "bytes": 165
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-resources.txt",
+    "sha256": "a117855616f59b732aafd86078d166b75e77cec547c2d2919a284e5ced88f2f6",
+    "bytes": 2751
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-results.json",
+    "sha256": "296d3e69083976e989039e457df549f8fce8555e0cdda20f25280a5662047b73",
+    "bytes": 5062
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-sso-form.png",
+    "sha256": "cf24bfd4692e2d52befab4e686561b4ca8e8272a22d9e93e01a08ca01e75ec4b",
+    "bytes": 4574
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-sso-login.png",
+    "sha256": "9b5ead1933b652791320ebcea558966b10c6c291df1804ba4b2d8b6d5b77956e",
+    "bytes": 74606
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-sso-success.png",
+    "sha256": "c22be8b8acaa4a922a2b3b06249c0a41594dc75f13f84da767406d0347b0b328",
+    "bytes": 107548
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/kubernetes-version.json",
+    "sha256": "3f16bf9961860a8f12d09d74898d5dd2d2cd8846287afa9ec27b8566722a1dbb",
+    "bytes": 643
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/lab-os-release.txt",
+    "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763",
+    "bytes": 400
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/lab-uname.txt",
+    "sha256": "1b51c5e392549faf23175238f1e2d6e6404edb4e453a78476e244c53e28ac11c",
+    "bytes": 135
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/local-unit-environment.json",
+    "sha256": "56785e8782ce4421cb9d254cccdd76c8849e27c1c3d4d07bf71a8b9dfd48902c",
+    "bytes": 255
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/local-unit-tests.txt",
+    "sha256": "3ece9017d291949c69350a6041e81a1c83cbb4b0390d27b666a809e326cce961",
+    "bytes": 3458
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/local-unit-tests.xml",
+    "sha256": "0523d49508539f567f458698bfbdbd226e631303296b2eedc84657298c8587ea",
+    "bytes": 2884
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/model-manifest.json",
+    "sha256": "18a187682ed5ba8f0b5bb0ca81f26a057577da1547c65cbfc7ac004f107d6d3c",
+    "bytes": 646
+  },
+  {
+    "path": "uts-sbdt/validation-evidence/source-sha.txt",
+    "sha256": "4d5d36667c07ae3c2f37a6f490aaccfb6528f73d52ebddb37a5daa2047bd6bd9",
+    "bytes": 41
+  }
+]
