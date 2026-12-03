@@ -31,13 +31,13 @@
   },
   {
     "path": "uts-sbdt/VALIDATION.md",
-    "sha256": "436cb1062a9a5fb712c875248c69350a77d657f37fcbded01c5b7b3a41bdb090",
-    "bytes": 2352
+    "sha256": "0f37b2842f88942cbd79e82e7370164f72abf68183b196a7ad2b186f7f077dcd",
+    "bytes": 3068
   },
   {
     "path": "uts-sbdt/backend/.dockerignore",
-    "sha256": "336e49e225693fcacda415d4014548b2a46d9ed5334dae6cc22561d7c23043cb",
-    "bytes": 45
+    "sha256": "26d47a9a5c9a957d4ba03d05a6bfae9ddd05cc9132889b0eaa3fbad09fdbaa6b",
+    "bytes": 56
   },
   {
     "path": "uts-sbdt/backend/Dockerfile",
@@ -91,13 +91,13 @@
   },
   {
     "path": "uts-sbdt/database/start-replica.sh",
-    "sha256": "2e60368a37098ae5c2cdad0f31f1132de6ece018378e94298bb786b2e5d3044b",
-    "bytes": 989
+    "sha256": "27b863444708648d27d3162e1eeff502b7632dda3b33b44387e9e9306f1dc179",
+    "bytes": 1120
   },
   {
     "path": "uts-sbdt/docker-compose.yml",
-    "sha256": "fa95e15a32cecb2413630b7e890ebcde256dbe01b29dc259a2080ad9392c01ea",
-    "bytes": 2885
+    "sha256": "3a4828e62aa684ae9889a77362298e4ddb8d7e6c05fb3f3e28583314e2326585",
+    "bytes": 3820
   },
   {
     "path": "uts-sbdt/gateway/nginx.conf",

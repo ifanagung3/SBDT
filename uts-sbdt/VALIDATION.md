@@ -43,3 +43,17 @@ menyatakan akurasi pemakaian bengkel nyata.
 Workflow GitHub Actions tersedia untuk menjalankan ulang pengujian. Hasil yang
 tercatat di sini berasal dari eksekusi lokal; keberhasilan workflow tidak diklaim.
 Kredensial, access token lengkap, dan kode otorisasi tidak disertakan.
+
+## Perubahan setelah validasi
+
+Perubahan berikut dibuat setelah commit yang diuji (`3d3154a`, dipublikasikan sebagai `598b3c4`)
+dan **belum dijalankan ulang** dengan `scripts/e2e.py`:
+
+- `docker-compose.yml`: healthcheck untuk backend (`/ready`) dan Keycloak (`/health/ready`
+  pada port 9000), `restart: unless-stopped` untuk semua layanan, dan gateway baru
+  dijalankan setelah backend serta Keycloak sehat.
+- `database/start-replica.sh`: konfigurasi standby (`primary_conninfo`, `hot_standby`,
+  `standby.signal`) ditulis sekali saat bootstrap, tidak lagi ditambahkan pada setiap restart.
+- `backend/.dockerignore`: menambahkan `.venv` dan `*.md`.
+
+Hasil pada bagian sebelumnya tetap merujuk ke kode yang diuji.

@@ -14,6 +14,12 @@ if [ ! -s "$PGDATA/PG_VERSION" ]; then
   for attempt in $(seq 1 60); do
     rm -rf "$staging"
     if pg_basebackup -h postgres-primary -U replicator -D "$staging" -X stream -R; then
+      # Standby settings are written once, at bootstrap; later restarts reuse them.
+      cat >> "$staging/postgresql.auto.conf" <<'PGCONF'
+primary_conninfo = 'host=postgres-primary port=5432 user=replicator passfile=/tmp/replica.pgpass application_name=autogarage_replica'
+hot_standby = on
+PGCONF
+      touch "$staging/standby.signal"
       rmdir "$PGDATA"
       mv "$staging" "$PGDATA"
       break
@@ -22,9 +28,5 @@ if [ ! -s "$PGDATA/PG_VERSION" ]; then
   done
 fi
 test -s "$PGDATA/PG_VERSION"
-cat >> "$PGDATA/postgresql.auto.conf" <<'PGCONF'
-primary_conninfo = 'host=postgres-primary port=5432 user=replicator passfile=/tmp/replica.pgpass application_name=autogarage_replica'
-hot_standby = on
-PGCONF
-touch "$PGDATA/standby.signal"
+test -f "$PGDATA/standby.signal"
 exec postgres -D "$PGDATA"
